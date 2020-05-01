@@ -1,37 +1,36 @@
 1. Mendownload Framework dibawah ini pada web resminnya.
-## * Codeigniter v3.1.11 (PHP Framework) (https://codeigniter.com/)
-## * Uikit v3.4.0 (UI Framework) (https://getuikit.com/)
-
-![image](https://user-images.githubusercontent.com/43957606/80769595-e8b88f80-8b77-11ea-8aec-4d05ec91fba7.png)
+   * Codeigniter v3.1.11 (PHP Framework) (https://codeigniter.com/)
+   * Uikit v3.4.0 (UI Framework) (https://getuikit.com/)
+   ![image](https://user-images.githubusercontent.com/43957606/80769595-e8b88f80-8b77-11ea-8aec-4d05ec91fba7.png)
 
 2. Mengekstrak file Codeigniter dan meletakkannya pada folder XAMPP htdoc dengan nama folder visin-gcharts. 
-* Untuk menjalankan/menampilkan visin-gchart dengan cara menjalankan xampp dan mengakses http://localhost/visin-gcharts/
+   * Untuk menjalankan/menampilkan visin-gchart dengan cara menjalankan xampp dan mengakses http://localhost/visin-gcharts/
 
 3. Mengekstrak file Uikit dan memindahkan file tersebut ke dalam folder baru dengan nama vendor yang diletakkan didalam folder visin-gchars.
 
 4. Menyiapkan data json yang akan di olah, dengan mendownload file json di https://github.com/faridsurya/dataset.
 
 5. Membuat fungsi yang berkaitan dengan URL dan URI agar dapat berfungsi seperti base url.
-* Membuka file application/config/autoload.php dan ubah baris kode` $autoload['helper']=array()` menjadi `$autoload['helper']=array('url').`
+   * Membuka file application/config/autoload.php dan ubah baris kode` $autoload['helper']=array()` menjadi `$autoload['helper']=array('url').`
 
 6. Membuat file application/views/visin.php dan diisi dengan kode berikut;
-`<?php`
-`defined('BASEPATH') OR exit('No direct script access allowed');`
-`?><!DOCTYPE html>`
-`<html lang="en">`
-`<head>`
-`<meta charset="utf-8">`
-`<title>Visin Google Charts</title>`
-`<link rel="stylesheet" href="<?php echo base_url('vendor/uikit/css/'); ?>uikit.css">`
-`</head>`
-`<body>`
-`<div class="uk-flex uk-flex-column uk-flex-middle uk-flex-center uk-height-viewport" style="background-color:#ccc; height:300px;">`
-`<span>Hello</span>  `
-`<div uk-spinner></div>`
-`</div>`
-`<script src="<?php echo base_url('vendor/uikit/js/'); ?>uikit.js"></script>`
-`</body>`
-`</html>`
+<?php
+defined('BASEPATH') OR exit('No direct script access allowed');
+?><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Visin Google Charts</title>
+<link rel="stylesheet" href="<?php echo base_url('vendor/uikit/css/'); ?>uikit.css">
+</head>
+<body>
+<div class="uk-flex uk-flex-column uk-flex-middle uk-flex-center uk-height-viewport" style="background-color:#ccc; height:300px;">
+<span>Hello</span>  
+<div uk-spinner></div>
+</div>
+<script src="<?php echo base_url('vendor/uikit/js/'); ?>uikit.js"></script>
+</body>
+</html>
 
 7. Membuat file application/controllers/Visin.php dan diisi dengan kode berikut ini.
 `<?php`
