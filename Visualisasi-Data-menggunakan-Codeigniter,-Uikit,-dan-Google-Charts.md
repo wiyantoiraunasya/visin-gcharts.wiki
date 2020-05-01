@@ -82,12 +82,30 @@
 
        ![image](https://user-images.githubusercontent.com/43957606/80774033-02f96a00-8b86-11ea-8dd2-caa8d5b6ffb2.png)
 
+       * Mengupdate file view/visin.php menjadi seperti berikut ini:
+
+       ![image](https://user-images.githubusercontent.com/43957606/80774128-510e6d80-8b86-11ea-97bc-34d6a6a50b63.png)
+
+       * Hasil : 
+
+       ![image](https://user-images.githubusercontent.com/43957606/80774173-6e433c00-8b86-11ea-91f7-fe815a27f577.png)
 
     d. Memvisualisasikan data penjualan berdasarkan Bulanan di Tahun tertentu dengan diagram Bar.
-     
+       * Mengupdate file controllers/Visin.php sehigga menjadi seperti berikut ini:
+
+       ![image](https://user-images.githubusercontent.com/43957606/80774235-9b8fea00-8b86-11ea-9523-b927c6ceb58d.png)
+       ![image](https://user-images.githubusercontent.com/43957606/80774243-a0ed3480-8b86-11ea-9ac1-ff5d4eb2d6a2.png)
+
+      * Mengupdate file view/visin.php menjadi seperti berikut ini:
+
+      ![image](https://user-images.githubusercontent.com/43957606/80774294-ce39e280-8b86-11ea-9b9d-8f49256d696b.png)
+
+      * Hasil : 
+
+      ![image](https://user-images.githubusercontent.com/43957606/80774327-e9a4ed80-8b86-11ea-8f32-ada65785bd77.png)
 
 14. Tampilan Hasil pemvisualisasian Analisis Penjualan.
 ![image](https://user-images.githubusercontent.com/43957606/80770373-51a10700-8b7a-11ea-809d-3ec95f55c46a.png)
 ![image](https://user-images.githubusercontent.com/43957606/80770383-582f7e80-8b7a-11ea-9b50-60ce15f8b6cd.png)
 
-TERIMA KASIH :)
+                                                   TERIMA KASIH 
