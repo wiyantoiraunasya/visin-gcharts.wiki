@@ -14,23 +14,23 @@
    * Membuka file application/config/autoload.php dan ubah baris kode` $autoload['helper']=array()` menjadi `$autoload['helper']=array('url').`
 
 6. Membuat file application/views/visin.php dan diisi dengan kode berikut;
-<?php
-defined('BASEPATH') OR exit('No direct script access allowed');
-?><!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Visin Google Charts</title>
-<link rel="stylesheet" href="<?php echo base_url('vendor/uikit/css/'); ?>uikit.css">
-</head>
-<body>
-<div class="uk-flex uk-flex-column uk-flex-middle uk-flex-center uk-height-viewport" style="background-color:#ccc; height:300px;">
-<span>Hello</span>  
-<div uk-spinner></div>
-</div>
-<script src="<?php echo base_url('vendor/uikit/js/'); ?>uikit.js"></script>
-</body>
-</html>
+> <?php
+> defined('BASEPATH') OR exit('No direct script access allowed');
+> ?><!DOCTYPE html>
+> <html lang="en">
+> <head>
+> <meta charset="utf-8">
+> <title>Visin Google Charts</title>
+> <link rel="stylesheet" href="<?php echo base_url('vendor/uikit/css/'); ?>uikit.css">
+> </head>
+> <body>
+> <div class="uk-flex uk-flex-column uk-flex-middle uk-flex-center uk-height-viewport" style="background-color:#ccc; height:300px;">
+> <span>Hello</span>  
+> <div uk-spinner></div>
+> </div>
+> <script src="<?php echo base_url('vendor/uikit/js/'); ?>uikit.js"></script>
+> </body>
+> </html>
 
 7. Membuat file application/controllers/Visin.php dan diisi dengan kode berikut ini.
 `<?php`
