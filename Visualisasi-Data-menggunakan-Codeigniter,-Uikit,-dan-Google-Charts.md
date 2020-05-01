@@ -37,9 +37,13 @@
 11. Menyusun Problem Statement
     Problem statement yang diperoleh dari data row terebut diantaranya adalah:
     a. Bagaimana data penjualan berdasarkan region.
+
     b. Bagaimana data penjualan berdasdarkan sales.
+
     c. Bagaimana data penjualan berdasarkan produk.
+
     d. Bagaimana data penjualan berdasarkan bulan di tahun tertentu.
+
     Problem statement ini yang akan divisualisasikan.
 
 12. Menentukan Layout Visualisasi berdasarkan hasil penyususunan problem statement.
