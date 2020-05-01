@@ -1,6 +1,6 @@
 1. Mendownload Framework dibawah ini pada web resminnya.
-* Codeigniter v3.1.11 (PHP Framework) (https://codeigniter.com/)
-* Uikit v3.4.0 (UI Framework) (https://getuikit.com/)
+## * Codeigniter v3.1.11 (PHP Framework) (https://codeigniter.com/)
+## * Uikit v3.4.0 (UI Framework) (https://getuikit.com/)
 
 ![image](https://user-images.githubusercontent.com/43957606/80769595-e8b88f80-8b77-11ea-8aec-4d05ec91fba7.png)
 
